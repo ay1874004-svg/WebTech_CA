@@ -1,6 +1,6 @@
-# CA2 - Task Manager App 📱
+# Task Manager App 📱
 
-A Flutter mobile application to manage **Tasks**, **Schedule**, and **Notes** — built for CA2 assignment.
+A Flutter mobile application to manage **Tasks**, **Schedule**, and **Notes**.
 
 ---
 
